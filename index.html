@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Song for My GF</title>
+</head>
+<body>
+  <h1>🎵 This song is for you 💖</h1>
+
+  <audio controls>
+    <source src="taswirtk.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Aya ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to bottom, #ffccd5, #ff8fab);
+      text-align: center;
+      padding: 20px;
+      margin: 0;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    h1, h2 {
+      color: #d63384;
+    }
+
+    button {
+      background: #ff69b4;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      margin: 10px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #ff1493;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .message {
+      font-size: 18px;
+      margin-top: 20px;
+    }
+
+    .hearts {
+      font-size: 40px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- Page 1 -->
+    <div id="page1">
+      <h1>❤️ A Little Question ❤️</h1>
+      <h2>Is your name Aya Zentai?</h2>
+      <button onclick="nextPage('page2')">Yes</button>
+      <button onclick="nextPage('page2')">Yes 😌</button>
+    </div>
+
+    <!-- Page 2 -->
+    <div id="page2" class="hidden">
+      <h2>Do you love Abdio?</h2>
+      <button onclick="nextPage('page3')">Yes</button>
+      <button onclick="nextPage('page3')">So much yes ❤️</button>
+    </div>
+
+    <!-- Page 3 -->
+    <div id="page3" class="hidden">
+      <h2>Do you see yourself as his wife?</h2>
+      <button onclick="nextPage('win')">Yes of course 💍</button>
+      <button onclick="nextPage('lose')">Well… we will see 😅</button>
+    </div>
+
+    <!-- Lose -->
+    <div id="lose" class="hidden">
+      <h2>You lose 😢</h2>
+      <p class="message">
+        Alhhhmmmmaaarrrraaaaa 😂💔 <br>
+        But don’t worry… he still loves you 😉
+      </p>
+      <button onclick="restart()">Try again</button>
+    </div>
+
+    <!-- Win -->
+    <div id="win" class="hidden">
+      <h2>You win 🎉❤️</h2>
+      <p class="message">
+        This boy <b>kaybghik بزاف</b>  
+        and wants to spend the rest of his life with you.  
+        Please don’t disappoint him 💕
+      </p>
+      <button onclick="nextPage('final')">Continue</button>
+    </div>
+
+    <!-- Valentine -->
+    <div id="final" class="hidden">
+      <h2>Will you be my Valentine? 💘</h2>
+      <button onclick="nextPage('end')">Yes</button>
+      <button onclick="nextPage('end')">Yes hhhh 😍</button>
+    </div>
+
+    <!-- End -->
+    <div id="end" class="hidden">
+      <h1>Happy Valentine’s Day 💖</h1>
+      <div class="hearts">❤️❤️❤️</div>
+      <p class="message">
+        You are everything to me.  
+        I love you forever 😘
+      </p>
+      <button onclick="restart()">Start again</button>
+    </div>
+
+  </div>
+
+  <script>
+    function nextPage(id) {
+      document.querySelectorAll('.container > div')
+        .forEach(div => div.classList.add('hidden'));
+      document.getElementById(id).classList.remove('hidden');
+    }
+
+    function restart() {
+      nextPage('page1');
+    }
+  </script>
+</body>
+</html>
